@@ -1,0 +1,28 @@
+# Build artifacts
+build*/
+
+# Downloaded sources
+downloads/
+
+# Shared state cache
+sstate-cache/
+
+# Temp files
+tmp/
+
+# Configuration files (often contain machine-specific paths)
+build/conf/*
+
+# Generated SDKs
+*.sh
+*.run
+
+# Eclipse IDE files
+.project
+.cproject
+.settings/
+
+# Other
+*.log
+*.swp
+*.bak
